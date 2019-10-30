@@ -12,7 +12,7 @@ Những kinh nghiệm và những nghiên cứu thì các cao thủ lâu năm h�
 Bài viết dưới đây sẽ chia sẻ cho những người chơi có được những cách chơi lô  đề có độ chính xác cao tuyệt đối khi chơi. 
 
 
-**Xem ngay xổ số Đà Lạt:**
+**Xem ngay xổ số Đà Lạt:** https://xsmb.me/xsdl-sxdl-xo-so-da-lat.html
 
 
 Nhưng trước khi chơi đánh lô đề thì cần phải lưu ý những điểm sau đây để có lãi nhiều nhất và tuyệt đối người không quá tham lam dùng quá nhiều số trong cùng 1 ngày. Nên việc đánh quá nhiều số sẽ không thể nào tăng được tỉ lệ trúng cho bạn mà cần phải dựa và lựa chọn ra một phương pháp hay có thể kết hợp nhiều phương pháp với nhau để đánh. 
