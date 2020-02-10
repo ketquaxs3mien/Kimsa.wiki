@@ -53,7 +53,7 @@ Còn nếu 66 đi kèm với 33 
 Còn thấy cặp lô 060 thì ngày hôm sau hãy chơi ngay lại 1 con số. 
 
 
-**Tham khảo kết quả xổ số Đà Lạt miền nam hàng tuần:** https://www.inaturalist.org/lists/2636789-Ket-qua-xo-so-Da-Lat-hom-nay-KQXSDL-XSDL-SXDL-Truc-tiep-xo-so-Da-Let-nhanh-nhat
+**Tham khảo kết quả xổ số Đà Lạt miền nam hàng tuần:** https://enetget.com/post/508990
 
 
 Còn nếu thấy lô về 51 thì ngày hôm sau vẫn chắc chắn sẽ là co 15 hoặc có thể trả lại nguyên cặp. Với trường hợp này người chơi cần phải ôm ngay 2 con để có thể chắc ăn được. 
