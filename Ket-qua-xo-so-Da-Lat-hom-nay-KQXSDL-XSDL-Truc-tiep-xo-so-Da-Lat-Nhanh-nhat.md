@@ -23,7 +23,7 @@ Những mẹo đơn giản giúp người chơi có được các số 0 ở đ�
 Những quy tắc người chơi cần nắm được khi đánh lô đề, với mẹo này giúp người chơi có được đó là cần phải chơi đó là quy tắc bọc lót. Với quy tắc này sẽ khiến người chơi sẽ có được độ an toàn khi chơ, cách này sẽ tăng được tỷ lệ trúng cho người chơi bằng cách ngoài việc chọn 1 số mà mình thích nhất bạn cũng có thể lựa chọn thêm một con số khác theo sau nó .  Ví dụ có thể đánh lộn lại để bắt được con số, đề phòng những con số mà nó về. 
 
 
-**Xem kết quả tại đây:** https://enetget.com/post/508990
+**Xem kết quả tại đây:** hhttps://www.youtube.com/playlist?list=PL-8D-AQfI4xFbuPTRzHw_P3mOg9F8Gp-R
 
 
 Thông thường việc lựa chọn những con về 2 nháy, đó là những mẹo đánh lô đề một cách tốt nhất, đây chính là lựa chọn cách 1 hôm rồi hãy đánh cặp lô đó. Ví dụ ngày 1 65 thì đến ngày 3 bạn sẽ đánh ngày có 565 hoặc lộn lại nhé. 
