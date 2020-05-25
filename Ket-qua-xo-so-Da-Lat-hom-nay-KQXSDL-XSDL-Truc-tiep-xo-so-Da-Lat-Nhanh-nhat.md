@@ -34,7 +34,7 @@ Con trong trường hợp thấy nuôi các cầu đẹp ko gãy nên chạy nga
 
 Nếu kể về những phương pháp bọc lót thì người chơi cũng không nên bỏ qua phương pháp này đó là theo thiên bát quái và hậu bát quái, các này là một trong những phương pháp liên quan đến tâm linh chính vì vậy dùng quẻ để bắt số, chỉ có 08 quẻ từ 1 đến 8 bởi số 9 sẽ quy về 1 và số 0 sẽ quy về 8. Và trong đó, người chơi có thể lựa chọn 8 lót 0 hoặc 0 lót 8 hay cặp số 1 lót 9, hay 9 lót 1 không kể đến hàng trăm và hàng chục, hàng đơn vị. 
 
-**Tham khảo chi tiết chơi lô:** **https://www.bountysource.com/teams/ket-qua-xo-so-3-mien-hang-ngay-truc-tiep-xo-so-ba-mien-nhanh-nhat**
+**Tham khảo chi tiết chơi lô:** **https://ok.ru/xs3mxs3mienxsmbkqxsktmb/statuses/151533763733666**
 
 
 Một số mẹo đánh lô đề mà người chơi cần phải quan tâm đó là những cặp thường đi kèm với nhau như: 
